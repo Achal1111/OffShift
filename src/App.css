@@ -1,0 +1,111 @@
+.page {
+  text-align: left;
+  padding: 2rem 1.5rem 3rem;
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.header h1 {
+  font-size: 1.75rem;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+}
+
+.sub {
+  margin: 0;
+  font-size: 0.95rem;
+  max-width: 38rem;
+}
+
+.panel {
+  margin-top: 1.75rem;
+  padding: 1.25rem 1.25rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--bg) 92%, var(--accent) 4%);
+}
+
+.metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.pill {
+  font-size: 0.85rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.pill.ok {
+  border-color: color-mix(in srgb, var(--accent-border) 60%, var(--border));
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.actions button {
+  font: inherit;
+  font-size: 0.875rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.actions button:hover:not(:disabled) {
+  border-color: var(--accent-border);
+}
+
+.actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.log {
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  font-family: var(--mono);
+  color: var(--text-h);
+  word-break: break-word;
+}
+
+.code-hint {
+  margin-top: 2rem;
+  background: var(--social-bg);
+}
+
+.code-hint h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.code-hint ol {
+  margin: 0.75rem 0 0;
+  padding-left: 1.35rem;
+  font-size: 0.9rem;
+}
+
+.code-hint li {
+  margin-bottom: 0.5rem;
+}
+
+.code-hint code {
+  font-size: 0.82rem;
+}
